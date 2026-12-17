@@ -1,0 +1,7 @@
+{
+  "name": "big-project",
+  "version": "0.1.0",
+  "description": "Keeps a project of many weeks on track: one plan file, a tracker page, every decision and action on record, agents and sessions that each own their files, and runs on a schedule.",
+  "license": "MIT",
+  "keywords": ["project", "tracker", "roadmap", "planning", "agents", "sessions", "schedule"]
+}

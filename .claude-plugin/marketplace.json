@@ -1,0 +1,17 @@
+{
+  "name": "big-project",
+  "owner": {
+    "name": "big-project"
+  },
+  "metadata": {
+    "description": "One skill that keeps a project of many weeks on track.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "big-project",
+      "source": "./",
+      "description": "Keeps a project of many weeks on track: one plan file, a tracker page, every decision and action on record, and runs on a schedule."
+    }
+  ]
+}
